@@ -1,0 +1,3 @@
+import { BookOpen, Clapperboard } from 'lucide-react';
+import { ModulePage } from '@/components/module-page';
+export default function HobbiesPage(){return <ModulePage eyebrow="MY INTERESTS" title="Hobbies" description="A little home for the stories you read and the worlds you visit on screen." icon={BookOpen} items={[{title:'Bookshelf',description:'Keep your reading list, books in progress, finished books, page progress, ratings and personal reviews.'},{title:'Movies & Series',description:'Collect your watchlist, track what you are watching, save completed titles and write your own reviews.',href:'/movies'}]}/>}
