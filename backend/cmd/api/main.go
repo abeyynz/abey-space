@@ -50,6 +50,10 @@ func main() {
 	router.POST("/api/v1/notes", handlers.CreateNote(pool))
 	router.PATCH("/api/v1/notes/:id", handlers.UpdateNote(pool))
 	router.DELETE("/api/v1/notes/:id", handlers.DeleteNote(pool))
+	router.GET("/api/v1/journal", handlers.JournalEntries(pool))
+	router.POST("/api/v1/journal", handlers.CreateJournalEntry(pool))
+	router.PATCH("/api/v1/journal/:id", handlers.UpdateJournalEntry(pool))
+	router.DELETE("/api/v1/journal/:id", handlers.DeleteJournalEntry(pool))
 	log.Printf("Abey's Space API listening on :%s", port)
 	if err := router.Run(":" + port); err != nil {
 		log.Fatal(err)
